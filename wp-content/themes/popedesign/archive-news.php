@@ -36,7 +36,12 @@ $day      = get_query_var('day');
                 $image = wp_get_attachment_image( get_field( 'news_image' ), 'isotope');
 
                 $image_type = get_field('image_type');
-
+                $override = get_field('thumbnail_override');
+                
+                if( $override ){ 
+                  $image_type = 'override'; 
+                }
+                
                 if( $image_type == 'full' ){
                   $isotope_class = 'full-image';
                 }
@@ -47,6 +52,11 @@ $day      = get_query_var('day');
 
                 if( !$image ){
                   $isotope_class = 'no-image';
+                }
+                
+                if( $override ){
+                  $isotope_class = 'override-image';
+                  $image = wp_get_attachment_image( $override, 'full');
                 }
               ?>
               <div class="isotope <?php echo $isotope_class; ?>">

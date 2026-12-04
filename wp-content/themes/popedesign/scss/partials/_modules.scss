@@ -1038,6 +1038,9 @@ div.people-rows {
       .extra-image {
        padding-left: 15px;
        padding-right: 15px;
+       @include breakpoint(desktop){
+        max-width: 570px;
+       }
       }
     }
     &.people-3 {

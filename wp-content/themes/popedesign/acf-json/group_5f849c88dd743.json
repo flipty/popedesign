@@ -71,7 +71,7 @@
         },
         {
             "key": "field_6b13313da873d",
-            "label": "Grid Photo",
+            "label": "Leadership Grid Photo",
             "name": "grid_photo",
             "aria-label": "",
             "type": "image",
@@ -267,5 +267,5 @@
     "display_title": "",
     "allow_ai_access": false,
     "ai_description": "",
-    "modified": 1796419918
+    "modified": 1796426562
 }

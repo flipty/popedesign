@@ -1887,16 +1887,28 @@ div.people-rows div.person-row {
   display: flex;
   flex-flow: row;
   justify-content: space-between;
+  margin-bottom: 15px;
+}
+@media only screen and (max-width: 1023px) {
+  div.people-rows div.person-row {
+    flex-flow: row wrap;
+  }
 }
 div.people-rows div.person-row .person {
-  width: 265px;
-  margin: 15px 7.5px;
+  max-width: 25%;
+}
+@media only screen and (max-width: 1023px) {
+  div.people-rows div.person-row .person {
+    max-width: none;
+    width: 45%;
+    margin: 7.5px;
+  }
 }
 div.people-rows div.person-row .person h3 {
   font-size: 16px;
   font-weight: 600;
   margin-bottom: 5px;
-  margin-top: 20px;
+  margin-top: 5px;
   color: #418b94;
   text-align: center;
 }
@@ -1909,18 +1921,16 @@ div.people-rows div.person-row .person h4 {
   text-align: center;
 }
 div.people-rows div.person-row .person img {
-  max-width: 100%;
+  max-width: calc(100% - 15px);
   height: auto;
-}
-div.people-rows div.person-row .extra-image {
-  margin: 15px 0 15px 7.5px;
+  margin: 0 auto;
 }
 div.people-rows div.person-row .extra-image img {
-  max-width: 100%;
+  width: 100%;
   height: auto;
 }
 div.people-rows div.person-row.people-1 .extra-image {
-  max-width: 895px;
+  margin: 0;
 }
 section.services .inner ul.service-list {
   display: flex;

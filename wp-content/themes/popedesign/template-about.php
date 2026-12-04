@@ -64,7 +64,7 @@ get_header();
     <p><?php echo get_field('people_content');?></p>
     
     <div class="people-rows">
-      <div class="container">
+      
       <?php while (have_rows('people_rows')): the_row();
         $row_people = get_sub_field('people');
         $row_count = count($row_people);
@@ -89,7 +89,7 @@ get_header();
         </div>
       <?php endwhile; ?>
 
-      </div>
+      
     </div>
 
   </div>

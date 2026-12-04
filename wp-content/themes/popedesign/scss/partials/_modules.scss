@@ -963,14 +963,23 @@ div.people-rows {
     display: flex;
     flex-flow: row;
     justify-content: space-between;
+    margin-bottom: 15px;
+    @include breakpoint(mobile){
+      flex-flow: row wrap;
+    }
     .person {
-      width: 265px;
-      margin: 15px 7.5px;
+      max-width: 25%;
+      //margin: 15px 7.5px;
+      @include breakpoint(mobile){
+        max-width: none;
+        width: 45%;
+        margin: 7.5px;
+      }
       h3 {
         font-size: 16px;
         font-weight: 600;
         margin-bottom: 5px;
-        margin-top: 20px;
+        margin-top: 5px;
         color: $color-teal;
         text-align: center;
       }
@@ -983,14 +992,15 @@ div.people-rows {
         text-align: center;
       }
       img {
-        max-width: 100%;
+        max-width: calc(100% - 15px);
         height: auto;
+        margin: 0 auto;
+        //padding: 0 7.5px;
       }
     }
     .extra-image {
-      margin: 15px 0 15px 7.5px;
       img {
-        max-width: 100%;
+        width: 100%;
         height: auto;
       }
     }
@@ -999,7 +1009,8 @@ div.people-rows {
 
       }
       .extra-image {
-        max-width: 895px;
+        //max-width: calc(100% - 280px);
+        margin: 0;
       }
     }
     &.people-2 {

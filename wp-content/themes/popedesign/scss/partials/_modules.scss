@@ -957,6 +957,69 @@ section.people {
   }
 }
 
+div.people-rows {
+  margin-bottom: 90px;
+  div.person-row {
+    display: flex;
+    flex-flow: row;
+    justify-content: space-between;
+    .person {
+      width: 265px;
+      margin: 15px 7.5px;
+      h3 {
+        font-size: 16px;
+        font-weight: 600;
+        margin-bottom: 5px;
+        margin-top: 20px;
+        color: $color-teal;
+        text-align: center;
+      }
+      h4 {
+        font-size: 11px;
+        margin-top: 5px;
+        text-transform: uppercase;
+        font-weight: 300;
+        color: $textcolor;
+        text-align: center;
+      }
+      img {
+        max-width: 100%;
+        height: auto;
+      }
+    }
+    .extra-image {
+      margin: 15px 0 15px 7.5px;
+      img {
+        max-width: 100%;
+        height: auto;
+      }
+    }
+    &.people-1 {
+      .person {
+
+      }
+      .extra-image {
+        max-width: 895px;
+      }
+    }
+    &.people-2 {
+      .person {
+
+      }
+    }
+    &.people-3 {
+      .person {
+
+      }
+    }
+    &.people-4 {
+      .person {
+
+      }
+    }
+  }
+}
+
 section.services {
   .inner {
     ul.service-list {

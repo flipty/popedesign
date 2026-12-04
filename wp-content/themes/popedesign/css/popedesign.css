@@ -1880,6 +1880,48 @@ section.people ul.inner li h4 {
   color: #5B5B5E;
 }
 
+div.people-rows {
+  margin-bottom: 90px;
+}
+div.people-rows div.person-row {
+  display: flex;
+  flex-flow: row;
+  justify-content: space-between;
+}
+div.people-rows div.person-row .person {
+  width: 265px;
+  margin: 15px 7.5px;
+}
+div.people-rows div.person-row .person h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 5px;
+  margin-top: 20px;
+  color: #418b94;
+  text-align: center;
+}
+div.people-rows div.person-row .person h4 {
+  font-size: 11px;
+  margin-top: 5px;
+  text-transform: uppercase;
+  font-weight: 300;
+  color: #5B5B5E;
+  text-align: center;
+}
+div.people-rows div.person-row .person img {
+  max-width: 100%;
+  height: auto;
+}
+div.people-rows div.person-row .extra-image {
+  margin: 15px 0 15px 7.5px;
+}
+div.people-rows div.person-row .extra-image img {
+  max-width: 100%;
+  height: auto;
+}
+div.people-rows div.person-row.people-1 .extra-image {
+  max-width: 895px;
+}
 section.services .inner ul.service-list {
   display: flex;
   flex-flow: row wrap;

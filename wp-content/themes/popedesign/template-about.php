@@ -62,22 +62,36 @@ get_header();
   <div class="container">
     <h2><?php echo get_field('people_headline');?></h2>
     <p><?php echo get_field('people_content');?></p>
-    <ul class="inner">
-      <?php while (have_rows('people')): the_row();
-      $person = get_sub_field('person');
-      $photo = get_field('photo', $person)
+    
+    <div class="people-rows">
+      <div class="container">
+      <?php while (have_rows('people_rows')): the_row();
+        $row_people = get_sub_field('people');
+        $row_count = count($row_people);
+        $extra_image = get_sub_field('extra_image');
+        $extra_image_alignment = get_sub_field('extra_image_alignment');
       ?>
-      <li>
-        <a href="<?php echo get_the_permalink($person);?>">
-          <?php echo wp_get_attachment_image($photo, 'full');?>
-          <h3><?php echo get_the_title($person);?>
-          <?php //if (get_field('accreditation', $person)) { echo ', '; echo get_field('accreditation', $person); } ?>
-          </h3>
-          <h4><?php echo get_field('title', $person);?></h4>
-        </a>
-      </li>
+        <div class="person-row people-<?php echo $row_count;?><?php if ($extra_image_alignment) { echo ' image-' . $extra_image_alignment;}?>">
+        <?php 
+        foreach ($row_people as $row_person){ ?>
+          <?php $person_image = get_field('photo', $row_person);?><!--grid_photo-->
+          <div class="person">
+            <?php echo wp_get_attachment_image($person_image, 'full');?>
+            <h3><?php echo get_the_title($row_person);?></h3>
+            <h4><?php echo get_field('title', $row_person);?></h4>
+          </div>
+        <?php } 
+        if ($extra_image){ ?>
+        <div class="extra-image">
+          <?php echo wp_get_attachment_image($extra_image, 'full'); ?>
+        </div>
+        <?php } ?>
+        </div>
       <?php endwhile; ?>
-    </ul>
+
+      </div>
+    </div>
+
   </div>
 </section>
 

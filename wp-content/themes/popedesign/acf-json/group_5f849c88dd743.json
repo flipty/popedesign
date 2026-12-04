@@ -70,6 +70,32 @@
             "mime_types": ""
         },
         {
+            "key": "field_6b13313da873d",
+            "label": "Grid Photo",
+            "name": "grid_photo",
+            "aria-label": "",
+            "type": "image",
+            "instructions": "the photo should be 291px by 276 px",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "return_format": "id",
+            "library": "uploadedTo",
+            "min_width": "",
+            "min_height": "",
+            "min_size": "",
+            "max_width": "",
+            "max_height": "",
+            "max_size": "",
+            "mime_types": "",
+            "allow_in_bindings": 1,
+            "preview_size": "thumbnail"
+        },
+        {
             "key": "field_4f9eeb6fbd0fa",
             "label": "Intro Copy",
             "name": "intro_copy",
@@ -241,5 +267,5 @@
     "display_title": "",
     "allow_ai_access": false,
     "ai_description": "",
-    "modified": 1786195855
+    "modified": 1796419918
 }

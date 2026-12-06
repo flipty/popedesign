@@ -1961,6 +1961,11 @@ div.people-rows div.person-row.people-1 .extra-image {
   padding-left: 15px;
   padding-right: 15px;
 }
+@media only screen and (min-width: 1024px) {
+  div.people-rows div.person-row.people-1 .extra-image {
+    max-width: 870px;
+  }
+}
 div.people-rows div.person-row.people-2 .extra-image {
   padding-left: 15px;
   padding-right: 15px;
